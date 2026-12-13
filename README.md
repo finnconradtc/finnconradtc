@@ -8,7 +8,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,py,lua,mysql,discord,discordjs&perline=14" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,py,discord,discordjs&perline=14" alt="Stack">
 </p>
 
 <p align="center">
@@ -18,13 +18,6 @@
 <br>
 
 <p align="center">
-  <b>Project:</b> <a href="https://github.com/TakeGroup"><b>TakeGroup</b></a>, menus &amp; scripts for FiveM
+  <b>Twitter:</b> <a href="https://x.com/xavoqt"><b>@xavoqt</b></a><br>
+  <b>Discord:</b> <a href="https://discord.gg/fokus"><b>FOKUS</b></a>
 </p>
-
-<p align="center">
-  <b>Project:</b> <a href="https://github.com/MountainV"><b>MountainV</b></a>, a FiveM roleplay server
-</p>
-
-<br>
-
-
