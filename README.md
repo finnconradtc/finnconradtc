@@ -1,16 +1,20 @@
-## Hi there 👋
+<h2 align="center">Hey, I'm Finn 👋</h2>
 
-<!--
-**finnconradtc/finnconradtc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Software developer from Kassel, Germany<br>
+  Building Discord bots
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Merry Christmas &amp; happy coding! 🎄</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,py,rust,discord,discordjs&perline=14" alt="Stack">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,webstorm,pycharm&perline=14" alt="Tools">
+</p>
